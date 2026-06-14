@@ -1,0 +1,121 @@
+Company,TypeName,Screen_Size,Resolution,Touchscreen,IPS,CPU,Clock_Speed,RAM,GPU,HDD,SSD,Flash_Storage,OpSys,Weight,Price,total storage
+Lenovo,Notebook,14.0,1920x1080,No,No,Intel Core i5,2.3,8,Intel HD Graphics,0,256,0,Windows,1.8,799.55,256
+Dell,Notebook,15.6,1920x1080,No,No,Intel Core i7,2.7,8,Nvidia GeForce,0,256,0,Linux,1.98,600.85,256
+Dell,Notebook,15.6,1366x768,No,No,Intel Core i3,2.0,4,Intel HD Graphics,1000,0,0,Windows,2.18,375.0,1000
+Lenovo,2 in 1 Convertible,13.9,1920x1080,Yes,Yes,Intel Core i7,1.8,8,Intel UHD Graphics,0,512,0,Windows,1.37,1241.29,512
+Dell,Notebook,15.6,1366x768,No,No,Intel Celeron Dual Core,1.6,4,Intel HD Graphics,500,0,0,Linux,2.2,184.55,500
+Chuwi,Notebook,15.6,1920x1080,No,No,Intel Atom,1.44,4,Intel HD Graphics,0,0,64,Windows,1.89,167.09,64
+Dell,Notebook,15.6,1920x1080,No,No,Intel Core i5,2.5,8,AMD Radeon R5,1000,0,0,Windows,2.24,379.3,1000
+Acer,Notebook,15.6,1366x768,No,No,AMD A9-Series,3.0,4,AMD Radeon R5,1000,0,0,Windows,2.1,265.17,1000
+Dell,2 in 1 Convertible,17.3,1920x1080,Yes,No,Intel Core i5,1.6,12,Nvidia GeForce,1000,0,0,Windows,2.77,670.66,1000
+Dell,Notebook,14.0,1920x1080,No,No,Intel Core i5,2.5,8,Intel HD Graphics,0,128,0,Windows,1.6,751.22,128
+Dell,Ultrabook,12.5,1366x768,No,No,Intel Core i3,2.3,4,Intel HD Graphics,500,0,0,Windows,1.5,762.06,500
+Acer,Notebook,14.0,1366x768,No,No,Intel Celeron Dual Core,1.6,4,Intel HD Graphics,0,0,32,ChromeOS,1.45,251.75,32
+Asus,Notebook,14.1,1366x768,No,No,Intel Celeron Dual Core,1.1,4,Intel HD Graphics,0,0,32,Windows,1.65,233.62,32
+Dell,Ultrabook,14.0,1920x1080,No,No,Intel Core i5,1.6,8,Intel UHD Graphics,0,256,0,Windows,1.6,771.36,256
+Dell,Notebook,15.6,1920x1080,No,No,Intel Core i7,2.7,4,AMD Radeon R5,0,256,0,Windows,2.18,496.11,256
+Asus,2 in 1 Convertible,13.3,1920x1080,Yes,Yes,Intel Core i5,2.5,8,Intel HD Graphics,0,256,0,Windows,1.27,622.99,256
+Asus,Gaming,17.3,1920x1080,No,Yes,Intel Core i7,2.8,8,Nvidia GeForce GTX,1000,256,0,Windows,2.7,1073.45,1256
+MSI,Gaming,17.3,1920x1080,No,No,Intel Core i7,2.8,16,Nvidia GeForce GTX,1000,256,0,Windows,2.7,1072.78,1256
+HP,Notebook,15.6,1920x1080,No,No,Intel Core i7,2.5,8,Intel HD Graphics,0,256,0,Windows,1.96,455.83,256
+Asus,Gaming,15.6,1920x1080,No,Yes,Intel Core i7,2.6,16,Nvidia GeForce GTX,1000,256,0,Windows,2.34,1560.84,1256
+HP,Notebook,15.6,1920x1080,No,No,Intel Core i5,2.3,8,Intel HD Graphics,0,256,0,Windows,1.88,1060.03,256
+Lenovo,2 in 1 Convertible,14.0,1920x1080,Yes,No,Intel Core i7,2.7,16,Intel HD Graphics,0,512,0,Windows,1.38,1174.15,512
+Asus,Notebook,14.0,1920x1080,No,No,Intel Celeron Dual Core,1.1,4,Intel HD Graphics,0,0,32,Windows,1.5,200.06,32
+Lenovo,Notebook,15.6,1366x768,No,No,AMD A12-Series,3.6,8,AMD Radeon R7,1000,0,0,Windows,2.2,288.0,1000
+Asus,Ultrabook,14.0,1920x1080,No,No,Intel Core i7,2.7,8,Intel HD Graphics,0,512,0,Windows,1.1,1257.4,512
+Lenovo,Notebook,14.0,1366x768,No,No,Intel Celeron Dual Core,1.6,4,Intel HD Graphics,0,0,32,Windows,1.43,183.94,32
+Dell,Workstation,15.6,3840x2160,No,No,Intel Xeon,3.0,16,Nvidia Quadro,1000,256,0,Windows,2.8,2050.91,1256
+Dell,Notebook,15.6,1920x1080,No,No,Intel Core i7,1.8,16,AMD Radeon ,2000,256,0,Windows,2.2,761.96,2256
+Lenovo,2 in 1 Convertible,14.0,1920x1080,Yes,No,Intel Core i5,2.3,4,Intel HD Graphics,0,128,0,Windows,1.8,559.22,128
+HP,Ultrabook,14.0,2560x1440,No,No,Intel Core i7,2.5,8,Intel HD Graphics,0,256,0,Windows,1.54,1475.71,256
+Lenovo,2 in 1 Convertible,15.6,1920x1080,Yes,Yes,Intel Core i7,2.8,8,Intel HD Graphics,0,256,0,Windows,2.0,872.06,256
+Acer,Gaming,17.3,1920x1080,No,Yes,Intel Core i7,2.8,16,Nvidia GeForce GTX,1000,256,0,Windows,4.2,1543.38,1256
+Dell,Gaming,15.6,3840x2160,No,Yes,Intel Core i7,2.8,16,Nvidia GeForce GTX,1000,512,0,Windows,2.65,1238.6,1512
+HP,Notebook,15.6,1920x1080,No,No,Intel Core i5,2.5,8,AMD FirePro ,500,0,0,Windows,1.9,774.71,500
+Lenovo,Notebook,15.6,1366x768,No,No,Intel Core i3,2.0,4,Intel HD Graphics,500,0,0,No OS,1.9,302.1,500
+Dell,Notebook,15.6,1920x1080,No,No,Intel Core i5,2.5,8,Intel HD Graphics,1000,0,0,Windows,2.18,561.23,1000
+Lenovo,Ultrabook,12.5,1920x1080,No,Yes,Intel Core i5,2.5,8,Intel HD Graphics,0,256,0,Windows,1.36,959.33,256
+Lenovo,Notebook,15.6,1366x768,No,No,Intel Pentium Quad Core,1.1,4,Intel HD Graphics,1000,0,0,No OS,2.2,241.67,1000
+Lenovo,Notebook,15.6,1920x1080,No,Yes,Intel Core i7,1.8,8,AMD Radeon RX ,0,256,0,Windows,2.1,825.44,256
+Dell,Notebook,15.6,1366x768,No,No,Intel Core i3,2.4,8,Intel HD Graphics,1000,0,0,Windows,2.3,308.14,1000
+Asus,2 in 1 Convertible,15.6,3840x2160,Yes,No,Intel Core i7,2.7,16,Nvidia GeForce GTX,2000,512,0,Windows,2.3,1207.72,2512
+Acer,Netbook,11.6,1366x768,No,Yes,Intel Celeron Dual Core,1.6,4,Intel HD Graphics,0,0,32,ChromeOS,1.25,199.38,32
+Asus,Gaming,17.3,1920x1080,No,No,Intel Core i7,2.8,16,Nvidia GeForce GTX,1000,256,0,Windows,3.0,1068.08,1256
+Asus,Notebook,15.6,1920x1080,No,No,Intel Core i5,2.5,4,Nvidia GeForce,1000,0,0,Linux,2.1,348.42,1000
+Lenovo,Ultrabook,12.5,2560x1440,Yes,Yes,Intel Core M,1.2,8,Intel HD Graphics,0,512,0,Windows,0.99,939.19,512
+Lenovo,Notebook,15.6,1366x768,No,No,Intel Pentium Quad Core,1.1,4,Intel HD Graphics,1000,0,0,Windows,2.2,207.44,1000
+Lenovo,Ultrabook,12.5,1920x1080,No,Yes,Intel Core i7,2.7,8,Intel HD Graphics,0,256,0,Windows,1.36,1063.38,256
+Microsoft,Ultrabook,13.5,2256x1504,Yes,No,Intel Core i7,2.5,16,Intel Iris Plus Graphics,0,512,0,Windows,1.25,1738.07,512
+Toshiba,Notebook,15.6,1366x768,No,No,Intel Core i5,2.3,4,Intel HD Graphics,500,0,0,Windows,2.1,523.64,500
+Lenovo,Gaming,17.3,1920x1080,No,Yes,Intel Core i7,2.7,32,Nvidia GeForce GTX,1000,256,0,Windows,4.6,1787.75,1256
+Dell,2 in 1 Convertible,15.6,1920x1080,Yes,Yes,Intel Core i5,2.7,8,Intel HD Graphics,0,256,0,Windows,2.3,734.43,256
+HP,2 in 1 Convertible,14.0,1920x1080,Yes,Yes,Intel Core i3,2.4,4,Nvidia GeForce,0,128,0,Windows,1.63,469.26,128
+HP,Workstation,17.3,1920x1080,No,Yes,Intel Xeon,2.9,16,Nvidia Quadro,0,256,0,Windows,3.0,2946.46,256
+HP,Notebook,15.6,1920x1080,No,No,AMD A6-Series,2.5,4,AMD Radeon R4,0,256,0,Windows,1.86,267.52,256
+HP,Ultrabook,15.6,1920x1080,No,No,Intel Core i7,2.5,8,AMD Radeon R7,0,256,0,Windows,1.84,870.71,256
+Apple,Ultrabook,13.3,2560x1600,No,Yes,Intel Core i5,2.9,8,Intel Iris Graphics,0,512,0,MacOS,1.37,1315.06,512
+Dell,2 in 1 Convertible,13.3,1920x1080,Yes,No,Intel Core i3,2.4,4,Intel HD Graphics,1000,0,0,Windows,1.71,435.69,1000
+Samsung,2 in 1 Convertible,15.0,1920x1080,Yes,No,Intel Core i7,2.7,16,AMD Radeon ,0,256,0,Windows,1.71,1207.72,256
+Acer,Notebook,15.6,1366x768,No,No,Intel Core i5,2.5,4,Intel HD Graphics,500,0,0,Windows,2.23,415.55,500
+Asus,2 in 1 Convertible,12.5,1920x1080,Yes,No,Intel Core M,0.9,4,Intel HD Graphics,0,0,64,ChromeOS,1.2,449.12,64
+Acer,Ultrabook,14.0,1920x1080,No,Yes,Intel Core i5,2.5,8,Intel Graphics,0,256,0,Windows,1.8,616.95,256
+Apple,Ultrabook,12.0,2304x1440,No,Yes,Intel Core i5,1.3,8,Intel HD Graphics,0,512,0,MacOS,0.92,1013.71,512
+HP,Notebook,15.6,1366x768,No,No,Intel Core i3,2.0,4,AMD Radeon ,500,0,0,Windows,1.86,294.5,500
+Lenovo,2 in 1 Convertible,15.6,1920x1080,Yes,Yes,Intel Core i7,2.5,4,Intel HD Graphics,0,256,0,Windows,1.8,568.61,256
+Dell,2 in 1 Convertible,13.3,3200x1800,Yes,No,Intel Core i5,1.2,8,Intel HD Graphics,0,256,0,Windows,1.24,1217.12,256
+Dell,Notebook,14.0,1366x768,No,No,Intel Core i5,2.5,8,Intel HD Graphics,0,256,0,Windows,1.6,756.39,256
+Asus,2 in 1 Convertible,11.6,1366x768,Yes,No,Intel Celeron Dual Core,1.1,2,Intel HD Graphics,0,0,32,Windows,1.1,184.62,32
+MSI,Gaming,18.4,1920x1080,No,No,Intel Core i7,2.9,32,Nvidia GTX,1000,512,0,Windows,4.4,1879.05,1512
+Samsung,Ultrabook,15.0,1920x1080,No,No,Intel Core i7,2.7,16,Nvidia GeForce,0,256,0,Windows,1.23,1241.29,256
+HP,Notebook,17.3,1920x1080,No,No,Intel Core i5,1.6,8,Nvidia GeForce,1000,128,0,Windows,2.5,655.89,1128
+HP,Notebook,15.6,1366x768,No,No,Intel Celeron Dual Core,1.6,4,Intel HD Graphics,1000,0,0,No OS,1.86,193.95,1000
+Lenovo,Notebook,15.6,1920x1080,No,No,Intel Core i5,2.5,4,Intel HD Graphics,1000,0,0,Windows,2.1,417.2,1000
+Acer,Notebook,15.6,1920x1080,No,No,Intel Core i3,2.7,4,Nvidia GeForce,0,256,0,Windows,7.2,384.0,256
+Asus,Ultrabook,13.3,1920x1080,No,Yes,Intel Core M,0.9,8,Intel HD Graphics,0,512,0,Windows,1.2,489.4,512
+Lenovo,Notebook,17.3,1600x900,No,No,Intel Core i7,2.7,6,Nvidia GeForce,1000,128,0,Windows,2.8,637.09,1128
+Lenovo,Notebook,15.6,1920x1080,No,No,Intel Core i5,2.5,8,Nvidia GeForce,1000,128,0,Windows,2.3,549.82,1128
+Lenovo,Notebook,15.6,3840x2160,No,Yes,Intel Xeon,3.1,32,Nvidia Quadro,0,1000,0,Windows,2.5,3288.84,1000
+Dell,Notebook,15.6,1366x768,No,No,Intel Core i7,2.7,8,AMD Radeon R7,1000,0,0,Windows,2.36,502.82,1000
+Samsung,Ultrabook,13.3,1920x1080,No,No,Intel Core i7,2.7,16,Intel HD Graphics,0,256,0,Windows,0.81,1107.02,256
+Lenovo,2 in 1 Convertible,13.3,1920x1080,Yes,Yes,Intel Core i7,2.7,8,Intel HD Graphics,0,256,0,Windows,1.37,1179.81,256
+Lenovo,Notebook,15.6,1920x1080,No,No,Intel Core i5,2.5,6,Nvidia GeForce,0,256,0,Windows,2.4,466.57,256
+HP,2 in 1 Convertible,13.3,1920x1080,Yes,No,Intel Core i5,2.5,4,Intel HD Graphics,0,256,0,Windows,1.28,1207.72,256
+Apple,Ultrabook,13.3,2560x1600,No,Yes,Intel Core i5,2.0,8,Intel Iris Graphics,0,256,0,MacOS,1.37,952.61,256
+Dell,Notebook,13.3,1366x768,No,No,Intel Core i3,2.0,4,Intel HD Graphics,500,0,0,Windows,1.65,569.96,500
+Acer,Notebook,11.6,1366x768,No,No,Intel Pentium Quad Core,1.6,4,Intel HD Graphics,0,0,128,Windows,1.4,325.59,128
+Dell,Notebook,14.0,1366x768,No,No,Intel Core i5,2.5,4,Intel HD Graphics,500,0,0,Windows,1.6,587.41,500
+HP,Notebook,17.3,1920x1080,No,No,AMD A6-Series,2.5,4,AMD Radeon ,500,0,0,Windows,2.71,294.71,500
+Dell,Notebook,15.6,1366x768,No,No,Intel Core i3,2.0,4,AMD Radeon R5,1000,0,0,Windows,2.18,412.2,1000
+Asus,Gaming,17.3,1920x1080,No,Yes,AMD Ryzen 7,3.0,16,AMD Radeon RX ,1000,256,0,Windows,3.25,1476.25,1256
+Dell,Ultrabook,14.0,1920x1080,No,No,Intel Core i7,2.8,8,Intel HD Graphics,0,256,0,Linux,1.6,737.79,256
+Dell,Notebook,17.3,1920x1080,No,No,Intel Core i7,1.8,16,AMD Radeon ,2000,256,0,Windows,2.8,937.17,2256
+Dell,Ultrabook,13.3,1920x1080,No,Yes,Intel Core i7,1.8,8,Intel UHD Graphics,0,256,0,Windows,1.21,1107.02,256
+Lenovo,2 in 1 Convertible,14.0,2560x1440,Yes,Yes,Intel Core i5,2.5,8,Intel HD Graphics,0,256,0,Windows,1.42,1564.19,256
+Dell,Gaming,17.3,3840x2160,No,No,Intel Core i7,2.8,32,Nvidia GeForce GTX,1000,1000,0,Windows,4.36,2456.66,2000
+Dell,Netbook,11.6,1366x768,No,No,Intel Celeron Dual Core,1.6,4,Intel HD Graphics,0,0,16,ChromeOS,1.26,198.04,16
+Microsoft,Ultrabook,13.5,2256x1504,Yes,No,Intel Core i5,2.5,8,Intel HD Graphics,0,256,0,Windows,1.252,899.58,256
+Dell,Notebook,15.6,1920x1080,No,No,Intel Core i5,1.6,4,AMD Radeon ,0,256,0,Windows,2.2,502.82,256
+HP,Notebook,15.6,1366x768,No,No,Intel Core i7,2.5,6,AMD Radeon R5,1000,0,0,Windows,2.19,512.89,1000
+MSI,Gaming,17.3,1920x1080,No,No,Intel Core i7,2.7,16,Nvidia GeForce GTX,1000,128,0,Windows,4.5,1576.95,1128
+Asus,Notebook,17.3,1920x1080,No,No,Intel Core i5,2.5,8,Nvidia GeForce GTX,500,256,0,Windows,2.69,598.15,756
+HP,Notebook,14.0,1920x1080,No,No,Intel Core i7,2.7,8,Intel HD Graphics,0,256,0,Windows,1.48,867.36,256
+HP,Notebook,15.6,1920x1080,No,No,Intel Core i3,2.0,4,Intel HD Graphics,1000,0,0,Windows,1.86,314.85,1000
+Asus,Notebook,14.0,1366x768,No,No,Intel Core i3,2.4,4,Intel HD Graphics,0,128,0,Windows,1.3,341.71,128
+Lenovo,Notebook,15.6,1366x768,No,No,Intel Core i7,2.5,8,Nvidia GeForce,500,0,0,No OS,2.2,422.27,500
+Toshiba,Notebook,15.6,1920x1080,No,Yes,Intel Core i7,2.5,8,Intel HD Graphics,0,256,0,Windows,2.2,939.19,256
+Dell,Notebook,15.6,1920x1080,No,Yes,Intel Core i7,1.8,8,Nvidia GeForce,1000,256,0,Windows,2.16,758.82,1256
+HP,Notebook,15.6,1920x1080,No,Yes,AMD A9-Series,3.0,6,AMD Radeon ,0,256,0,Windows,1.95,435.69,256
+Dell,2 in 1 Convertible,13.3,1920x1080,Yes,No,Intel Core i5,1.6,8,Intel UHD Graphics,1000,0,0,Windows,1.55,442.41,1000
+HP,Notebook,14.0,1366x768,No,No,Intel Core i5,2.5,4,Intel HD Graphics,500,0,0,Windows,2.31,798.21,500
+MSI,Gaming,17.3,1920x1080,No,No,Intel Core i7,2.6,8,Nvidia GeForce GTX,1000,128,0,Windows,2.9,1014.5,1128
+Dell,Ultrabook,13.3,1920x1080,No,No,Intel Core i5,1.6,8,Intel UHD Graphics,0,256,0,Windows,1.23,939.19,256
+HP,Ultrabook,12.5,1920x1080,No,No,Intel Core i7,2.5,8,Intel HD Graphics,0,256,0,Windows,1.26,1542.01,256
+HP,Notebook,15.6,1920x1080,No,Yes,AMD A10-Series,2.5,6,AMD Radeon ,0,128,0,Windows,1.91,381.92,128
+Dell,2 in 1 Convertible,15.6,1920x1080,Yes,Yes,Intel Core i3,2.3,4,Intel HD Graphics,1000,0,0,Windows,2.08,534.37,1000
+Asus,Notebook,15.6,1366x768,No,No,Intel Core i3,2.4,4,Intel HD Graphics,1000,0,0,Windows,2.37,267.85,1000
+Dell,Notebook,15.6,1366x768,No,No,Intel Celeron Dual Core,1.6,2,Intel HD Graphics,500,0,0,Windows,2.2,254.43,500
+Dell,Notebook,15.6,1366x768,Yes,No,Intel Core i5,2.5,8,Intel HD Graphics,2000,0,0,Windows,2.36,374.18,2000
+Acer,Notebook,15.6,1366x768,No,No,Intel Core i3,2.4,4,Intel HD Graphics,1000,0,0,Windows,2.4,257.79,1000
+MSI,Gaming,17.3,1920x1080,No,No,Intel Core i5,2.5,8,Nvidia GeForce GTX,1000,128,0,Windows,2.7,735.1,1128
+HP,Notebook,17.3,1600x900,No,No,Intel Core i3,2.0,8,Intel HD Graphics,0,256,0,Windows,2.5,429.58,256
